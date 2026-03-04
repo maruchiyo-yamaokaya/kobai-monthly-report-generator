@@ -10,6 +10,20 @@ ExcelマクロのVBAビジネスロジックをPythonに移行したスクリプ
 - **Git**: https://git-scm.com/
 - **uv**: https://docs.astral.sh/uv/
 
+### Windowsでのインストール方法
+
+PowerShellを開いて以下を実行してください。
+
+```powershell
+winget install Git.Git
+```
+
+```powershell
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+インストール後、ターミナルを再起動すれば `git` と `uv` コマンドが使えるようになります。
+
 ## 毎月の運用手順
 
 ### 1. 準備
@@ -19,20 +33,12 @@ ExcelマクロのVBAビジネスロジックをPythonに移行したスクリプ
    - `run.bat`（初回は本リポジトリからコピー）
    - 入力CSVファイル（3つ）
 
-### 2. run.bat のリポジトリURL編集（初回のみ）
-
-`run.bat` をテキストエディタで開き、以下の行を自身のリポジトリURLに書き換えてください。
-
-```
-git clone https://github.com/maruchiyo-yamaokaya/kobai-monthly-report-generator.git .app
-```
-
-### 3. 実行
+### 2. 実行
 
 `run.bat` をダブルクリックします。
 
 - 初回実行時: `.app` フォルダが自動作成され、リポジトリのcloneと依存関係のインストールが行われます
-- 2回目以降: セットアップをスキップし、すぐに処理が実行されます
+- 2回目以降: 最新版への自動更新後、処理が実行されます
 
 処理が完了すると、作業フォルダに出力ファイルが生成されます。
 
