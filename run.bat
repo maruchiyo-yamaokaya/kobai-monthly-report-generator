@@ -32,6 +32,18 @@ if not exist ".app" (
     echo.
     echo === セットアップ完了 ===
     echo.
+) else (
+    REM 2回目以降: 最新版に更新
+    echo === 最新版を確認しています ===
+    cd .app
+    git pull
+    if errorlevel 1 (
+        echo.
+        echo 警告: 更新の取得に失敗しました。前回のバージョンで実行します。
+    )
+    uv sync --quiet
+    cd ..
+    echo.
 )
 
 uv run --project .app python .app/main.py
