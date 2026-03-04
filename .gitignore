@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# テスト
+.hypothesis/
+.pytest_cache/
+
+# IDE
+.kiro/
+
+# データファイル（業務データ）
+*.csv
+*.CSV
+*.xlsx
+*.xlsm
+*.xml
+
+# バックアップ
+_backup_vba_output/
+
+# VBA元ソース
+module.bas
+
+# ロックファイル（uv syncで再生成）
+uv.lock

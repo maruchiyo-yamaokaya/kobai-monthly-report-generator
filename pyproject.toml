@@ -1,0 +1,15 @@
+[project]
+name = "excel-macro-to-python"
+version = "0.1.0"
+description = "ExcelマクロのVBAビジネスロジックをPythonに移行するスクリプト"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "hypothesis>=6.0",
+]
