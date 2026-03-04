@@ -7,7 +7,7 @@ if not exist ".app" (
     echo.
 
     echo GitHubリポジトリをcloneしています...
-    git clone https://github.com/USERNAME/REPO.git .app
+    git clone https://github.com/maruchiyo-yamaokaya/kobai-monthly-report-generator.git .app
     if errorlevel 1 (
         echo.
         echo エラー: git cloneに失敗しました。

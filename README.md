@@ -24,7 +24,7 @@ ExcelマクロのVBAビジネスロジックをPythonに移行したスクリプ
 `run.bat` をテキストエディタで開き、以下の行を自身のリポジトリURLに書き換えてください。
 
 ```
-git clone https://github.com/USERNAME/REPO.git .app
+git clone https://github.com/maruchiyo-yamaokaya/kobai-monthly-report-generator.git .app
 ```
 
 ### 3. 実行
